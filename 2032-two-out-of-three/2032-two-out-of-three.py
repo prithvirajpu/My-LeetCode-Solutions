@@ -4,5 +4,5 @@ class Solution:
         a2=set(nums2)
         a3=set(nums3)
         allnums=a1 | a2 | a3
-        res=[i for i in allnums if (i in a1) + (i in a2) + ( i in a3)>=2]
-        return res
+        return [i for i in allnums if (i in a1) + (i in a2) + ( i in a3)>=2]
+        
