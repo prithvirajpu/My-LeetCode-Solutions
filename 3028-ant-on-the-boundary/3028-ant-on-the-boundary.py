@@ -6,4 +6,4 @@ class Solution:
             res+=i
             if res==0:
                 boundary+=1
-        return boundary if boundary else 0
+        return boundary
